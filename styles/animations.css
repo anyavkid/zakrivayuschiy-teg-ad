@@ -10,16 +10,48 @@
 
 */
 
-.contour { transition: fill .1s linear; }
-.core { transition: fill .3s linear .03s; }
-.main-body { transition: fill .3s linear; }
-.sparks { opacity: 0; }
-.like-icon:hover :is(.core, .main-body) { fill: var(--ink); }
-.like-icon:is(:active, .is-liked) :is(.core, .main-body) { fill: var(--red); }
-.like-icon:is(:hover, :active, .is-liked) .core { transition-delay: 0s; }
-.like-icon:is(:hover, :active, .is-liked) .main-body { transition-delay: .05s; }
-.like-icon.is-liked .contour { fill: var(--red); transition: fill .3s linear .06s; }
-.is-liked .heart { transform-origin: center; animation: pulse .3s ease-in .1s; }
-.is-liked .sparks { animation: flash .3s ease-in .3s; }
-@keyframes pulse { 50% { transform: scale(1.25); } }
-@keyframes flash { 50% { opacity: 1; } }
+.contour {
+  transition: fill .1s linear;
+}
+.core {
+  transition: fill .3s linear .03s;
+}
+.main-body {
+  transition: fill .3s linear;
+}
+.sparks {
+  opacity: 0;
+}
+.like-icon:hover :is(.core, .main-body) {
+  fill: var(--ink);
+}
+.like-icon:is(:active, .is-liked) :is(.core, .main-body) {
+  fill: var(--red);
+}
+.like-icon:is(:hover, :active, .is-liked) .core {
+  transition-delay: 0s;
+}
+.like-icon:is(:hover, :active, .is-liked) .main-body {
+  transition-delay: .05s;
+}
+.like-icon.is-liked .contour {
+  fill: var(--red);
+  transition: fill .3s linear .06s;
+}
+.is-liked .heart {
+  transform-origin: center;
+  animation: pulse .3s ease-in .1s;
+}
+.is-liked .sparks {
+  animation: flash .3s ease-in .3s;
+}
+@keyframes pulse {
+  50% {
+    transform: scale(1.25);
+    }
+  }
+@keyframes flash {
+  50% {
+    opacity: 1;
+    }
+  }
