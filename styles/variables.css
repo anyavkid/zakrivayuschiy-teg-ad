@@ -1,1 +1,16 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+
+:root {
+  --font: Inter, sans-serif;
+  --pixel: PressStart2P, monospace;
+  --regular: 400;
+  --bold: 700;
+  --ink: #000;
+  --paper: #fff;
+  --stroke: #fff;
+  --red: #f00;
+  --width: min(100%, clamp(375px, 48.61vw, 700px));
+  --grid: repeating-linear-gradient(90deg, #d3d3d3 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(#d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(#e7e7e7 .01%, #1a1a1a);
+}
